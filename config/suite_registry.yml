@@ -1,0 +1,9 @@
+# Maps Spark data types to suite files
+numeric: suites/numeric_suite.json
+string: suites/string_suite.json
+boolean: suites/boolean_suite.json
+date: suites/date_suite.json
+array: suites/array_suite.json
+struct: suites/struct_suite.json
+map: suites/map_suite.json
+binary: suites/binary_suite.json

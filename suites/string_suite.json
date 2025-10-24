@@ -1,0 +1,7 @@
+{
+  "expectation_suite_name": "string_suite",
+  "expectations": [
+    {"expectation_type": "expect_column_value_lengths_to_be_between", "kwargs": {"min_value": 0, "max_value": 255, "mostly": 0.95}},
+    {"expectation_type": "expect_column_proportion_of_unique_values_to_be_between", "kwargs": {"min_value": 0.0, "max_value": 1.0}}
+  ]
+}

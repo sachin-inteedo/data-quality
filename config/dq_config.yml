@@ -1,0 +1,17 @@
+completeness_threshold: 0.98
+uniqueness_threshold: 1.0
+
+numeric_bounds:
+  min_value: 0
+  max_value: 100000000
+  stdev_max: 1000000
+  mean_max: 10000000
+
+string_length:
+  min: 0
+  max: 255
+  mostly: 0.95
+
+date_range:
+  min_date: "2000-01-01"
+  max_date: "2100-01-01"
